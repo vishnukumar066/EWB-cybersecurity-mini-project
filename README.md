@@ -1,23 +1,18 @@
 🔐 EWB Cybersecurity Mini Project
 
-<p align="center">
-<b>Academic Cybersecurity Project | Project Documentation | Implementation & Results</b>
-</p>
+Academic Cybersecurity Project | Documentation | Implementation | Results
 
-📌 Overview
+📌 About the Project
 
-Welcome to the EWB Cybersecurity Mini Project repository.
+Welcome to the EWB Cybersecurity Mini Project repository!
 
-This repository contains my academic cybersecurity mini project, developed as part of an educational assignment. It serves as a centralized collection of project resources, implementation-related files, documentation, generated outputs, and screenshots.
+This repository contains my academic mini project developed as part of a cybersecurity assignment. It brings together project documentation, implementation resources, generated outputs, and screenshots in one place.
 
-The project aims to explore practical cybersecurity concepts and their applications while developing technical knowledge, analytical thinking, and hands-on experience in the field of information security.
+The project focuses on exploring practical cybersecurity concepts, understanding information security principles, and gaining hands-on experience through technical implementation and documentation.
 
-This repository also documents the project work and provides supporting materials for reference, verification, and academic evaluation.
+This repository serves as a reference for the project work and provides supporting materials for academic review and evaluation.
 
 🎯 Project Objectives
-
-The primary objectives of this mini project are:
-
 Understand fundamental cybersecurity concepts and their practical applications.
 Gain hands-on experience with cybersecurity-related implementation.
 Explore relevant security practices and techniques.
@@ -27,7 +22,7 @@ Organize project resources, outputs, and supporting evidence.
 Develop technical, analytical, and problem-solving skills.
 📁 Repository Structure
 
-The repository is organized into the following structure for easy navigation and understanding.
+Below is the organization of the project repository:
 
 text
 EWB-cybersecurity-mini-project/
@@ -39,95 +34,84 @@ EWB-cybersecurity-mini-project/
 ├── 📑 VishnuKumar_Report.pdf
 │
 ├── 📂 outputs/
-│   └── Project-generated outputs and result files
+│   └── Generated project outputs and results
 │
 ├── 📂 screenshots/
-│   └── Screenshots of project implementation and execution
+│   └── Project implementation screenshots
 │
 └── 📘 README.md
 
-📂 File and Folder Description
-File / Directory	Description
-Student Guide.pdf	Reference document containing project guidelines and requirements.
-VishnuKumar_MiniProject.zip	Compressed archive containing the project implementation files.
-VishnuKumar_Report.pdf	Final academic project report and documentation.
-outputs/	Contains generated project outputs and results.
-screenshots/	Contains screenshots demonstrating project implementation and execution.
-README.md	Main repository documentation and project overview.
-🛠️ Technologies & Tools
-
-The technologies, tools, and resources used for the project are described in the implementation files and final project report.
-
-The repository includes the necessary supporting materials to understand the project implementation and review its results.
-
-⚙️ Project Resources
-
-The following resources are available in this repository:
-
-1. 📖 Student Guide
+📂 Repository Contents
+📖 1. Student Guide
 
 File: EWB - Cybersecurity Mini Project - Student Guide.pdf
 
-Contains the academic guidelines, project requirements, and reference information associated with the mini project.
+Contains the academic project guidelines, reference information, and requirements provided for the mini project.
 
-2. 💻 Project Implementation
+💻 2. Project Implementation Files
 
 File: VishnuKumar_MiniProject.zip
 
-Contains the packaged project files and implementation-related resources.
+Contains the compressed project files and related implementation resources.
 
-3. 📑 Final Project Report
+📑 3. Final Project Report
 
 File: VishnuKumar_Report.pdf
 
-Provides the project documentation, including the work carried out, implementation details, observations, and relevant findings.
+Contains the final academic project documentation, implementation details, observations, and relevant findings.
 
-4. 📊 Project Outputs
+📊 4. Project Outputs
 
-Directory: outputs/
+Folder: outputs/
 
-Contains the generated output files and results obtained during the project work.
+Contains the generated outputs and result files associated with the project implementation.
 
-5. 📸 Implementation Screenshots
+📸 5. Project Screenshots
 
-Directory: screenshots/
+Folder: screenshots/
 
-Contains visual evidence of the project implementation and execution process.
+Contains screenshots documenting the project implementation and execution process.
+
+🛠️ Technologies & Tools
+
+The technologies, tools, and resources used in this project are documented in the project implementation files and final report.
+
+Please refer to the project archive and documentation for the specific technical details.
 
 🎓 Learning Outcomes
 
-Working on this mini project helped develop an understanding of:
+Through this mini project, I aimed to develop:
 
-Practical cybersecurity concepts and information security principles.
-Cybersecurity implementation and project workflows.
-Technical documentation and reporting.
-Organizing and managing project resources.
-Using Git and GitHub for version control and project management.
-Technical analysis and problem-solving.
-👨‍💻 Author
+Practical understanding of cybersecurity and information security.
+Knowledge of cybersecurity implementation workflows.
+Technical documentation and reporting skills.
+Experience in organizing and managing project resources.
+Familiarity with Git and GitHub for version control.
+Analytical thinking and technical problem-solving abilities.
+👨‍💻 About the Author
 
 Vishnu Kumar
 
-Cybersecurity Mini Project
+Cybersecurity Project Developer
 
-GitHub: @vishnukumar066
-
-📌 Project Information
-Attribute	Details
-Project Name	EWB Cybersecurity Mini Project
-Project Category	Cybersecurity
+GitHub Profile: vishnukumar066
+📌 Project Details
+Category	Information
+Project Title	EWB Cybersecurity Mini Project
+Domain	Cybersecurity
 Project Type	Academic Mini Project
 Author	Vishnu Kumar
-Repository	EWB Cybersecurity Mini Project
-Platform	GitHub
+Repository Platform	GitHub
 ⚠️ Disclaimer
 
-This repository has been created for academic and educational purposes.
+This repository is intended for academic and educational purposes only.
 
-The project materials are maintained for learning, documentation, reference, and academic evaluation. Any practical cybersecurity activities should be performed only in authorized and controlled environments.
+The project materials are maintained for learning, documentation, reference, and academic evaluation. Any cybersecurity activities should be conducted only in authorized and controlled environments.
 
-<p align="center">
-<b>⭐ Thank you for visiting my repository!</b>
-<br>
-Feel free to explore the project documentation and supporting resources.
-</p>
+⭐ Thank You!
+
+Thank you for visiting my EWB Cybersecurity Mini Project repository.
+
+Feel free to explore the documentation, project resources, outputs, and screenshots.
+
+Happy Learning! 🚀
