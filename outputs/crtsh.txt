@@ -1,0 +1,7 @@
+# 2026-12-31 22:48:02 IST
+$ bash -c curl -s --max-time 60 'https://crt.sh/?q=%25.nmap.org&output=json' | grep -oE '"name_value":"[^"]+' | cut -d'"' -f4 | sed 's/\\n/\n/g' | sort -u | head -30
+issues.nmap.org
+nmap.org
+svn.nmap.org
+www.nmap.org
+www.svn.nmap.org

@@ -1,0 +1,25 @@
+# 2026-12-31 22:52:15 IST
+$ nmap --script ftp-vsftpd-backdoor -p 21 192.168.56.101
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-31 22:52 +0530
+Nmap scan report for 192.168.56.101
+Host is up (0.0048s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+| ftp-vsftpd-backdoor: 
+|   VULNERABLE:
+|   vsFTPd version 2.3.4 backdoor
+|     State: VULNERABLE (Exploitable)
+|     IDs:  CVE:CVE-2011-2523  BID:48539
+|       vsFTPd version 2.3.4 backdoor, this was reported on 2011-07-04.
+|     Disclosure date: 2011-07-03
+|     Exploit results:
+|       Shell command: id
+|       Results: uid=0(root) gid=0(root)
+|     References:
+|       https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/ftp/vsftpd_234_backdoor.rb
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-2523
+|       http://scarybeastsecurity.blogspot.com/2011/07/alert-vsftpd-download-backdoored.html
+|_      https://www.securityfocus.com/bid/48539
+
+Nmap done: 1 IP address (1 host up) scanned in 1.68 seconds
